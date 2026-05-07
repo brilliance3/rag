@@ -2,6 +2,7 @@ node_modules/
 dist/
 # 프로젝트 루트에만 로컬 비밀용 .env 허용 (backend/.env는 빈 키 템플릿으로 추적)
 /.env
+backend/.env
 *.log
 .DS_Store
 backend/chroma_data/
